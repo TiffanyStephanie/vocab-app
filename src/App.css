@@ -1,0 +1,202 @@
+.app {
+  width: min(960px, 100%);
+  margin: 0 auto;
+  padding: 32px 20px;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.app h1 {
+  margin: 0 0 24px;
+  text-align: center;
+}
+
+.app-section {
+  margin-bottom: 20px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  box-shadow: var(--shadow);
+}
+
+.app-section h2 {
+  margin: 0 0 16px;
+}
+
+.review-summary {
+  margin: 8px 0;
+  color: var(--text);
+}
+
+.practice-mode-control {
+  display: grid;
+  gap: 8px;
+  max-width: 260px;
+  margin-bottom: 12px;
+}
+
+.stats-panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.stats-panel div {
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--social-bg);
+}
+
+.stats-panel dt {
+  margin-bottom: 6px;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.stats-panel dd {
+  margin: 0;
+  color: var(--text-h);
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.app-section form,
+.app-section label {
+  display: grid;
+  gap: 8px;
+}
+
+.app-section form {
+  gap: 14px;
+}
+
+.app-section input,
+.app-section textarea,
+.app-section select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text-h);
+  background: var(--bg);
+  font: inherit;
+}
+
+.app-section textarea {
+  min-height: 160px;
+  resize: vertical;
+}
+
+.list-controls {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(140px, 180px) minmax(
+      140px,
+      180px
+    );
+  gap: 12px;
+  align-items: end;
+  margin-bottom: 12px;
+}
+
+.list-controls label {
+  display: grid;
+  gap: 8px;
+}
+
+.list-summary {
+  margin: 0 0 12px;
+}
+
+.app-section button {
+  width: fit-content;
+  padding: 8px 12px;
+  border: 1px solid var(--accent-border);
+  border-radius: 6px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  cursor: pointer;
+}
+
+.app-section button:hover {
+  border-color: var(--accent);
+}
+
+.app-section > div > button + button {
+  margin-left: 8px;
+}
+
+.word-card {
+  display: grid;
+  gap: 12px;
+}
+
+.word-card h2 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.word-card div {
+  display: grid;
+  gap: 10px;
+}
+
+.word-card div div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.word-list {
+  display: grid;
+  gap: 0;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.word-list li {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
+}
+
+.word-list li:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.word-list strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--text-h);
+  font-size: 20px;
+}
+
+.word-list p {
+  margin: 4px 0;
+}
+
+@media (max-width: 640px) {
+  .app {
+    padding: 20px 14px;
+  }
+
+  .app-section {
+    padding: 16px;
+  }
+
+  .word-list li {
+    display: grid;
+  }
+
+  .list-controls {
+    grid-template-columns: 1fr;
+  }
+}
